@@ -1,0 +1,18 @@
+{
+  "site": "uluwatusurfyogaretreats",
+  "originalUrl": "https://uluwatusurfyogaretreats.com",
+  "originalDomain": "uluwatusurfyogaretreats.com",
+  "siteType": "single-page",
+  "industry": "surf-yoga-retreat",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Montserrat", "allowed": ["Montserrat"], "maxFamilies": 1 },
+  "colours": { "brand": ["#113354", "#8b7c6c"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": { "maxSideMarginPx": 64, "maxSectionPaddingPx": 96, "maxFooterVh": 0.4, "footerFitsWithLastSection": true, "sectionsFitOneScreen": "single-page", "exemptSelectors": [] },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": { "primary": "Coastal Minimalism", "supporting": ["3D / Spatial UI", "WebGL / Shader-Based Design"], "layout": ["One-Page Scrolling Design", "Bento Grid", "Split-Screen Layout"], "interaction": ["Scroll-Triggered Animation Design", "Micro-interaction-Driven UI"] },
+  "notes": ["User asked for 3D + interactive; tilt cards limited to the card itself (not cursor-follow effects)."]
+}
